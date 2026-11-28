@@ -1,5 +1,14 @@
 {
   "events": [
+    {
+  "id": "evt-317",
+  "title": "CPCS-324 Assignment 3",
+  "description": "Assignment 3",
+  "endTime": "2026-12-12T23:59:00",
+  "type": "assignment",
+  "courseCode": "CPCS-324",
+  "section": "ALL"
+},
  
   {
     "id": "evt-313",
