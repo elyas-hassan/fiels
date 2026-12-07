@@ -9,7 +9,15 @@
   "courseCode": "CPCS-324",
   "section": "ALL"
 },
- 
+ {
+  "id": "evt-318",
+  "title": "CPCS-361 Quiz 2",
+  "description": "Quiz 2",
+  "endTime": "2026-12-12T23:59:00",
+  "type": "quiz",
+  "courseCode": "CPCS-361",
+  "section": "ALL"
+},
   {
     "id": "evt-313",
     "title": "CPCS-324 Project - Part 2",
