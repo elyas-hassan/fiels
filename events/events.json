@@ -1,6 +1,15 @@
 {
   "events": [
     {
+  "id": "evt-319",
+  "title": "CPCS-331 Submission of 4 Labs",
+  "description": "Submit all 4 labs. The submission may close at any time, so do not wait until the deadline.",
+  "endTime": "2026-12-17T11:59:00",
+  "type": "assignment",
+  "courseCode": "CPCS-331",
+  "section": "ALL"
+},
+    {
   "id": "evt-317",
   "title": "CPCS-324 Assignment 3",
   "description": "Assignment 3",
