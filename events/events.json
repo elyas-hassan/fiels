@@ -45,34 +45,10 @@
     "courseCode": "CPCS-331",
     "section": "ALL"
   },
-  {
-    "id": "evt-309",
-    "title": "CPCS-361 Project – First Submission",
-    "description": "Project – First Submission",
-    "endTime": "2026-11-29T23:59:00",
-    "type": "project",
-    "courseCode": "CPCS-361",
-    "section": "ALL"
-  },
-  {
-    "id": "evt-310",
-    "title": "CPCS-361 Project – Final Submission",
-    "description": "Project – Final Submission",
-    "endTime": "2026-12-05T23:59:00",
-    "type": "project",
-    "courseCode": "CPCS-361",
-    "section": "ALL"
-  },
 
-{
-  "id": "evt-222",
-  "title": "CPCS351 – Lab 4 – Graded Lab",
-  "description": "Lab Assignment | Individual work | Due November 29, 2026 | 11:59 PM",
-  "endTime": "2026-11-29T23:59:00",
-  "type": "assignment",
-  "courseCode": "CPCS-351",
-  "section": "CS1"
-},
+
+
+
 
 
 {
@@ -115,34 +91,6 @@
 
 
 
-{
-  "id": "evt-214",
-  "title": "CPCS351 – Phase3",
-  "description": "Group Project | Phase3 | 11:59 PM",
-  "endTime": "2026-11-22T23:59:00",
-  "type": "project",
-  "courseCode": "CPCS-351",
-  "section": "CS1"
-},
-{
-  "id": "evt-215",
-  "title": "CPCS351 – Phase4",
-  "description": "Group Project | Phase4 | 11:59 PM",
-  "endTime": "2026-12-20T23:59:00",
-  "type": "project",
-  "courseCode": "CPCS-351",
-  "section": "CS1"
-},
-{
-  "id": "evt-216",
-  "title": "CPCS351 – Final Submission",
-  "description": "Group Project | Final Submission [Presentation 2 + Complete Project Document] | 11:59 PM",
-  "endTime": "2026-12-27T23:59:00",
-  "type": "project",
-  "courseCode": "CPCS-351",
-  "section": "CS1"
-},
-
 
     
     {
@@ -156,34 +104,691 @@
     },
 
 
-
-
-
+    
   {
-    "id": "evt-304",
-    "title": "CPCS-371 project",
-    "description": "project deadline",
-    "endTime": "2026-12-06T23:59:00",
-    "type": "assignment",
-    "courseCode": "CPCS-371",
+    "id": "evt-312",
+    "title": "CPCS-302 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-20T13:00:00",
+    "type": "exam",
+    "courseCode": "CPCS-302",
     "section": "ALL"
-  },{
+  },
+  {
+    "id": "evt-313",
+    "title": "CPIS-334 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-20T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIS-334",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-314",
+    "title": "CPCS-301 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-20T15:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-301",
+    "section": "ALL"
+  },
+  {
     "id": "evt-315",
-    "title": "CPCS-361 Lab 9",
-    "description": "Lab 9 Submission",
-    "endTime": "2026-12-01T23:59:00",
-    "type": "assignment",
-    "courseCode": "CPCS-361",
-    "section": "CS1"
+    "title": "CPIS-357 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-20T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIS-357",
+    "section": "ALL"
   },
   {
     "id": "evt-316",
-    "title": "CPCS-361 Lab 10",
-    "description": "Lab 10",
-    "endTime": "2026-12-01T23:59:00",
-    "type": "assignment",
+    "title": "CPIT-260 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-20T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-260",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-317",
+    "title": "CPIS-320 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-21T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIS-320",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-318",
+    "title": "CPIS-420 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-21T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIS-420",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-319",
+    "title": "CPIT-405 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-21T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIT-405",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-320",
+    "title": "CS-201 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-21T13:00:00",
+    "type": "exam",
+    "courseCode": "CS-201",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-321",
+    "title": "CPIT-380 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-22T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-380",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-322",
+    "title": "CPIT-475 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-22T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-475",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-323",
+    "title": "CPIS-351 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-22T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIS-351",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-324",
+    "title": "CPIS-380 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-22T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIS-380",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-325",
+    "title": "CPIT-250 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-22T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIT-250",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-326",
+    "title": "CPCS-331 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-22T15:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-331",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-327",
+    "title": "CPIS-250 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-22T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIS-250",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-328",
+    "title": "CPCS-433 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-23T10:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-433",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-329",
+    "title": "CPCS-204 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-23T10:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-204",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-330",
+    "title": "CPCS-223 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-23T13:00:00",
+    "type": "exam",
+    "courseCode": "CPCS-223",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-331",
+    "title": "CPCS-203 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-23T15:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-203",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-332",
+    "title": "CPIT-456 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-23T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-456",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-333",
+    "title": "CPCS-336 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-23T15:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-336",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-334",
+    "title": "CPIS-240 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-24T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIS-240",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-335",
+    "title": "CPIT-375 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-24T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-375",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-336",
+    "title": "CPIT-425 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-24T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-425",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-337",
+    "title": "CPIS-312 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-24T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIS-312",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-338",
+    "title": "CPCS-324 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-24T15:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-324",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-339",
+    "title": "CPCS-403 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-24T15:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-403",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-340",
+    "title": "CPIS-363 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-24T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIS-363",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-341",
+    "title": "CPIT-251 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-24T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-251",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-342",
+    "title": "CPCS-494 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-27T10:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-494",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-343",
+    "title": "CPIT-440 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-27T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-440",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-344",
+    "title": "CPCS-202 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-27T13:00:00",
+    "type": "exam",
+    "courseCode": "CPCS-202",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-345",
+    "title": "CPIT-210 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-27T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIT-210",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-346",
+    "title": "CPIT-470 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-27T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIT-470",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-347",
+    "title": "CPIS-241 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-27T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIS-241",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-348",
+    "title": "CPIS-342 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-27T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIS-342",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-349",
+    "title": "CPIT-340 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-27T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-340",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-350",
+    "title": "CPIT-305 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-27T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-305",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-351",
+    "title": "CPIT-285 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-28T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-285",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-352",
+    "title": "CPIS-220 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-28T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIS-220",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-353",
+    "title": "CPIS-358 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-28T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIS-358",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-354",
+    "title": "CPCS-371 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-28T15:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-371",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-355",
+    "title": "CPIT-455 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-28T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-455",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-356",
+    "title": "CPCS-214 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-29T10:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-214",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-357",
+    "title": "CPCS-211 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-29T13:00:00",
+    "type": "exam",
+    "courseCode": "CPCS-211",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-358",
+    "title": "CPIS-428 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-29T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIS-428",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-359",
+    "title": "CPIT-220 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-29T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIT-220",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-360",
+    "title": "CPIT-280 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-29T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIT-280",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-361",
+    "title": "CPIS-490 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-30T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIS-490",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-362",
+    "title": "CPIT-330 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-30T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-330",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-363",
+    "title": "CPCS-335 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-30T13:00:00",
+    "type": "exam",
+    "courseCode": "CPCS-335",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-364",
+    "title": "CPCS-391 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-30T15:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-391",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-365",
+    "title": "CPCS-222 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-31T10:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-222",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-366",
+    "title": "CPCS-351 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-31T10:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-351",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-367",
+    "title": "CPIT-435 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-31T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-435",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-368",
+    "title": "CPIT-490 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-31T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-490",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-369",
+    "title": "CPCS-405 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-31T13:00:00",
+    "type": "exam",
+    "courseCode": "CPCS-405",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-370",
+    "title": "CPCS-432 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-31T13:00:00",
+    "type": "exam",
+    "courseCode": "CPCS-432",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-371",
+    "title": "CPIS-222 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-31T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIS-222",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-372",
+    "title": "CPIS-352 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2026-12-31T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIS-352",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-373",
+    "title": "CPCS-212 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-03T10:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-212",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-374",
+    "title": "CPCS-361 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-03T10:30:00",
+    "type": "exam",
     "courseCode": "CPCS-361",
-    "section": "CS1"
+    "section": "ALL"
+  },
+  {
+    "id": "evt-375",
+    "title": "CPCS-425 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-03T10:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-425",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-376",
+    "title": "CPIS-354 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-03T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIS-354",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-377",
+    "title": "CPIT-201 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-03T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIT-201",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-378",
+    "title": "CPIT-370 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-03T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIT-370",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-379",
+    "title": "CPIS-434 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-03T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIS-434",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-380",
+    "title": "CPIS-210 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-04T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIS-210",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-381",
+    "title": "CPIS-370 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-04T13:00:00",
+    "type": "exam",
+    "courseCode": "CPIS-370",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-382",
+    "title": "CPIT-345 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-04T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-345",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-383",
+    "title": "CPIT-240 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-05T10:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-240",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-384",
+    "title": "CPCS-241 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-05T13:00:00",
+    "type": "exam",
+    "courseCode": "CPCS-241",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-385",
+    "title": "CPCS-381 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-05T15:30:00",
+    "type": "exam",
+    "courseCode": "CPCS-381",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-386",
+    "title": "CPIS-360 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-05T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIS-360",
+    "section": "ALL"
+  },
+  {
+    "id": "evt-387",
+    "title": "CPIT-252 Final Exam",
+    "description": "Final Exam",
+    "endTime": "2027-01-05T15:30:00",
+    "type": "exam",
+    "courseCode": "CPIT-252",
+    "section": "ALL"
   }
+
   ]
 }
