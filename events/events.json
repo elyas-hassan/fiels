@@ -1,6 +1,15 @@
 {
   "events": [
     {
+  "id": "evt-388",
+  "title": "CPCS-324 Lab Work",
+  "description": "Lab Work",
+  "endTime": "2026-12-20T23:59:00",
+  "type": "assignment",
+  "courseCode": "CPCS-324",
+  "section": "ALL"
+},
+    {
   "id": "evt-319",
   "title": "CPCS-331 Submission of 4 Labs",
   "description": "Submit all 4 labs. The submission may close at any time, so do not wait until the deadline.",
@@ -9,40 +18,13 @@
   "courseCode": "CPCS-331",
   "section": "ALL"
 },
-    {
-  "id": "evt-317",
-  "title": "CPCS-324 Assignment 3",
-  "description": "Assignment 3",
-  "endTime": "2026-12-12T23:59:00",
-  "type": "assignment",
-  "courseCode": "CPCS-324",
-  "section": "ALL"
-},
- {
-  "id": "evt-318",
-  "title": "CPCS-361 Quiz 2",
-  "description": "Quiz 2",
-  "endTime": "2026-12-12T23:59:00",
-  "type": "quiz",
-  "courseCode": "CPCS-361",
-  "section": "ALL"
-},
   {
-    "id": "evt-313",
-    "title": "CPCS-324 Project - Part 2",
-    "description": "Project - Part 2",
-    "endTime": "2026-12-10T23:59:00",
-    "type": "project",
+    "id": "evt-389",
+    "title": "CPCS-324 Quiz + Presentation",
+    "description": "Quiz + Presentation the time of starting is the labled",
+    "endTime": "2026-12-16T13:00:00",
+    "type": "quiz",
     "courseCode": "CPCS-324",
-    "section": "ALL"
-  },
-  {
-    "id": "evt-314",
-    "title": "CPCS-331 Assignment 3",
-    "description": "Assignment 3",
-    "endTime": "2026-12-12T23:59:00",
-    "type": "assignment",
-    "courseCode": "CPCS-331",
     "section": "ALL"
   },
 
@@ -60,15 +42,7 @@
   "courseCode": "CPCS-331",
   "section": "ALL"
 },
-    {
-      "id": "evt-093",
-      "title": "November (جمادى الآخرة)",
-      "description": "موعد المكافأة لشهر جمادى الآخرة (مكافئة شهر نوفمبر)",
-      "endTime": "2026-11-25T23:59:59",
-      "type": "event",
-      "courseCode": "MONEY",
-      "section": "ALL"
-    },
+
     {
       "id": "evt-094",
       "title": "December (رجب)",
@@ -86,13 +60,7 @@
       "type": "event",
       "courseCode": "MONEY",
       "section": "ALL"
-    },
-
-
-
-
-
-    
+    },  
     {
       "id": "evt-096",
       "title": "February (رمضان)",
