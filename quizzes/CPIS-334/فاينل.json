@@ -131,7 +131,7 @@
         },
         {
             "type": "multiple-choice",
-            "question": "[Ch 6] Using the PERT weighted average formula [ (O + 4M + P) / 6 ], if Optimistic = 8 days, Most Likely = 10 days, and Pessimistic = 24 days, what is the PERT estimate?",
+            "question": "[Ch 6] Using the PERT weighted average, if Optimistic = 8 days, Most Likely = 10 days, and Pessimistic = 24 days, what is the PERT estimate?",
             "options": [
                 "10 days",
                 "12 days",
