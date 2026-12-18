@@ -1,0 +1,1080 @@
+{
+    "id": "1",
+    "category": "CPIS-334",
+    "title": "CPIS334:Chapters6, 8-13",
+    "timeLimit": 5400,
+    "questions": [
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] Which of the following is cited as having the least amount of flexibility on a project because it passes no matter what happens?",
+            "options": [
+                "Scope",
+                "Cost",
+                "Time",
+                "Quality"
+            ],
+            "answer": "Time"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 6] Schedule issues are the main reason for conflicts on projects, especially during the second half of projects.",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] What is the correct sequence of the seven Project Time Management processes?",
+            "options": [
+                "Plan -> Define -> Sequence -> Estimate resources -> Estimate durations -> Develop schedule -> Control schedule",
+                "Define -> Plan -> Sequence -> Estimate durations -> Estimate resources -> Develop schedule -> Control schedule",
+                "Plan -> Sequence -> Define -> Estimate resources -> Estimate durations -> Control schedule -> Develop schedule",
+                "Plan -> Define -> Estimate resources -> Sequence -> Estimate durations -> Develop schedule -> Control schedule"
+            ],
+            "answer": "Plan -> Define -> Sequence -> Estimate resources -> Estimate durations -> Develop schedule -> Control schedule"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] In Planning Schedule Management, setting variance thresholds such as ±10% for monitoring schedule performance is known as:",
+            "options": [
+                "Level of accuracy",
+                "Control thresholds",
+                "Reporting formats",
+                "Rules of performance measurement"
+            ],
+            "answer": "Control thresholds"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 6] A milestone is a significant event on a project that normally has zero duration and zero cost.",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] Which output of Defining Activities provides extra details such as predecessors, successors, logical relationships, leads and lags, constraints, and imposed dates?",
+            "options": [
+                "Activity list",
+                "Milestone list",
+                "Activity attributes",
+                "Resource breakdown structure"
+            ],
+            "answer": "Activity attributes"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] You cannot test the software code until you write it. This is an example of which type of dependency?",
+            "options": [
+                "Discretionary dependency",
+                "External dependency",
+                "Mandatory dependency",
+                "Internal dependency"
+            ],
+            "answer": "Mandatory dependency"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] Installing new software depending on the delivery of hardware from an external customer is an example of:",
+            "options": [
+                "Mandatory dependency",
+                "Discretionary dependency",
+                "External dependency",
+                "Finish-to-Finish dependency"
+            ],
+            "answer": "External dependency"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 6] In the Activity-On-Arrow (AOA) network diagramming method, arrows represent activities and nodes represent starting and ending points.",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] In an AOA network diagram, when two or more activities follow a single node, it is called a:",
+            "options": [
+                "Merge",
+                "Burst",
+                "Node",
+                "Loop"
+            ],
+            "answer": "Burst"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] Which of the following is NOT a dependency type in the Precedence Diagramming Method (PDM)?",
+            "options": [
+                "Finish to Start (FS)",
+                "Start to Start (SS)",
+                "Finish to Finish (FF)",
+                "End to Begin (EB)"
+            ],
+            "answer": "End to Begin (EB)"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] What is a hierarchical structure that identifies the project's resources by category and type?",
+            "options": [
+                "Work Breakdown Structure (WBS)",
+                "Risk Breakdown Structure (RBS)",
+                "Resource Breakdown Structure (RBS)",
+                "Organizational Breakdown Structure (OBS)"
+            ],
+            "answer": "Resource Breakdown Structure (RBS)"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] If you paint a house for 6 hours a day over 9 days, and there are 2 weekend days in between, what is the Effort and what is the Duration?",
+            "options": [
+                "Effort = 9 days, Duration = 54 hours",
+                "Effort = 54 hours, Duration = 11 days",
+                "Effort = 11 days, Duration = 54 hours",
+                "Effort = 54 hours, Duration = 9 days"
+            ],
+            "answer": "Effort = 54 hours, Duration = 11 days"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] Using the PERT weighted average formula [ (O + 4M + P) / 6 ], if Optimistic = 8 days, Most Likely = 10 days, and Pessimistic = 24 days, what is the PERT estimate?",
+            "options": [
+                "10 days",
+                "12 days",
+                "14 days",
+                "16 days"
+            ],
+            "answer": "12 days"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] On a Gantt chart, what symbol represents milestones?",
+            "options": [
+                "Thick black bars",
+                "Lighter horizontal bars",
+                "Black diamonds",
+                "Curved arrows"
+            ],
+            "answer": "Black diamonds"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] What does the 'A' stand for in the SMART criteria for milestones?",
+            "options": [
+                "Accurate",
+                "Assignable",
+                "Agreed",
+                "Actionable"
+            ],
+            "answer": "Assignable"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 6] The critical path is always the longest path through the network diagram and typically has zero slack (float).",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] Which schedule compression technique involves running activities in parallel or overlapping them?",
+            "options": [
+                "Crashing",
+                "Resource leveling",
+                "Fast tracking",
+                "Critical chain scheduling"
+            ],
+            "answer": "Fast tracking"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] In Critical Chain Scheduling, what is the additional time added before the project's due date called?",
+            "options": [
+                "Feeding buffer",
+                "Project buffer",
+                "Free slack",
+                "Total float"
+            ],
+            "answer": "Project buffer"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 6] To set realistic project schedules and allow for contingencies, the slides recommend scheduling only what percentage of project resources?",
+            "options": [
+                "50% to 60%",
+                "70% to 80%",
+                "85% to 95%",
+                "100%"
+            ],
+            "answer": "70% to 80%"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] How does the ISO define quality?",
+            "options": [
+                "Zero defects in all software releases",
+                "The degree to which a set of inherent characteristics fulfils requirements",
+                "Finishing a project under budget and ahead of schedule",
+                "Exceeding customer expectations at any cost"
+            ],
+            "answer": "The degree to which a set of inherent characteristics fulfils requirements"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] Which quality definition means 'a product can be used as it was intended, clearly understanding what the end user wants'?",
+            "options": [
+                "Conformance to requirements",
+                "Fitness for use",
+                "Quality assurance",
+                "Cost of conformance"
+            ],
+            "answer": "Fitness for use"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] Which Project Quality Management process focuses on defect PREVENTION by periodically evaluating overall project performance?",
+            "options": [
+                "Quality Planning",
+                "Quality Assurance",
+                "Quality Control",
+                "Quality Auditing"
+            ],
+            "answer": "Quality Assurance"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] Which Project Quality Management process focuses on defect DETECTION by monitoring specific project results?",
+            "options": [
+                "Quality Planning",
+                "Quality Assurance",
+                "Quality Control",
+                "Benchmarking"
+            ],
+            "answer": "Quality Control"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] Comparing specific project practices or product characteristics to those of other projects within or outside the organization is called:",
+            "options": [
+                "Quality audit",
+                "Benchmarking",
+                "Pareto analysis",
+                "Checksheet"
+            ],
+            "answer": "Benchmarking"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 8] Quality audits can only be performed by in-house auditors and must always be scheduled in advance.",
+            "answer": "false"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] Who is ultimately responsible for quality management on a project?",
+            "options": [
+                "The QA department",
+                "The customer",
+                "The project manager",
+                "The ISO organization"
+            ],
+            "answer": "The project manager"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] Which of the following is NOT one of the three main outcomes of Quality Control?",
+            "options": [
+                "Acceptance decisions",
+                "Rework",
+                "Process adjustments",
+                "Benchmarking"
+            ],
+            "answer": "Benchmarking"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] Cause-and-Effect diagrams are also known as:",
+            "options": [
+                "Pareto or 80-20 diagrams",
+                "Fishbone or Ishikawa diagrams",
+                "Tally sheets or checklists",
+                "Control or run charts"
+            ],
+            "answer": "Fishbone or Ishikawa diagrams"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 8] The '5 Whys' technique is used alongside Cause-and-Effect diagrams to peel away layers of symptoms and find the root cause of a problem.",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] On a Quality Control Chart, when a process is 'in control', any variations in results are created by:",
+            "options": [
+                "Non-random events",
+                "Random events",
+                "Poor training",
+                "Hardware failures"
+            ],
+            "answer": "Random events"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] Which quality tool uses tally marks to manually collect and analyze data?",
+            "options": [
+                "Histogram",
+                "Scatter diagram",
+                "Checksheet",
+                "Flowchart"
+            ],
+            "answer": "Checksheet"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] Which tool helps show whether there is a relationship between two variables (the closer the points are to a diagonal line, the stronger the relationship)?",
+            "options": [
+                "Scatter diagram",
+                "Histogram",
+                "Pareto chart",
+                "Control chart"
+            ],
+            "answer": "Scatter diagram"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] Which of the Seven Basic Tools of Quality is based on the 80-20 rule to help identify and prioritize problem areas?",
+            "options": [
+                "Histogram",
+                "Pareto chart",
+                "Cause-and-effect diagram",
+                "Checksheet"
+            ],
+            "answer": "Pareto chart"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] What is the graphic display of the logic and flow of processes showing activities, decision points, and the order of information processing?",
+            "options": [
+                "Flowchart",
+                "Histogram",
+                "Scatter diagram",
+                "Pareto chart"
+            ],
+            "answer": "Flowchart"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] The Cost of Quality equals:",
+            "options": [
+                "Prevention cost + Appraisal cost",
+                "Internal failure cost + External failure cost",
+                "Cost of conformance + Cost of nonconformance",
+                "Rework cost + Testing cost"
+            ],
+            "answer": "Cost of conformance + Cost of nonconformance"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 8] Fixing an identified software defect BEFORE the customer receives the product is classified as:",
+            "options": [
+                "Prevention cost",
+                "Appraisal cost",
+                "Internal failure cost",
+                "External failure cost"
+            ],
+            "answer": "Internal failure cost"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 8] A study reported in the slides stated that software bugs cost the U.S. economy $59.6 billion each year.",
+            "answer": "true"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 9] Risk management is reactive rather than proactive.",
+            "answer": "false"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 9] A general definition of project risk is an uncertainty that can have:",
+            "options": [
+                "Only a negative effect on project objectives",
+                "Only a positive effect on project objectives",
+                "A negative or positive effect on meeting project objectives",
+                "Only a financial effect on the project"
+            ],
+            "answer": "A negative or positive effect on meeting project objectives"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 9] Positive risks that result in good things happening (such as finishing way before schedule) are sometimes called:",
+            "options": [
+                "Contingencies",
+                "Workarounds",
+                "Opportunities",
+                "Fallbacks"
+            ],
+            "answer": "Opportunities"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 9] Which plans are predefined actions the project team will take if an identified risk event occurs?",
+            "options": [
+                "Fallback plans",
+                "Contingency plans",
+                "Procurement plans",
+                "Staffing plans"
+            ],
+            "answer": "Contingency plans"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 9] Which plans are developed for high-impact risks and are put into effect if attempts to reduce the risk are NOT effective?",
+            "options": [
+                "Contingency plans",
+                "Fallback plans",
+                "Risk registers",
+                "Contingency reserves"
+            ],
+            "answer": "Fallback plans"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 9] What is a hierarchy of potential risk categories for a project, similar in structure to a WBS?",
+            "options": [
+                "Resource Breakdown Structure (RBS)",
+                "Risk Breakdown Structure (RBS)",
+                "Work Breakdown Structure (WBS)",
+                "Probability/Impact Matrix"
+            ],
+            "answer": "Risk Breakdown Structure (RBS)"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 9] Which process prioritizes risks based on their relative probability and impact of occurrence using a Probability/Impact matrix?",
+            "options": [
+                "Identifying risks",
+                "Performing qualitative risk analysis",
+                "Performing quantitative risk analysis",
+                "Planning risk responses"
+            ],
+            "answer": "Performing qualitative risk analysis"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 9] Which process numerically estimates the effects of risks on project objectives?",
+            "options": [
+                "Planning risk management",
+                "Performing qualitative risk analysis",
+                "Performing quantitative risk analysis",
+                "Monitoring and controlling risks"
+            ],
+            "answer": "Performing quantitative risk analysis"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 9] Top Ten Risk Item Tracking is a tool used in Qualitative Risk Analysis.",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 9] Which negative risk response strategy involves eliminating a specific threat and its causes?",
+            "options": [
+                "Risk acceptance",
+                "Risk mitigation",
+                "Risk transference",
+                "Risk avoidance"
+            ],
+            "answer": "Risk avoidance"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 9] Shifting the consequences of a negative risk and responsibility to a third party is known as:",
+            "options": [
+                "Risk avoidance",
+                "Risk transference",
+                "Risk mitigation",
+                "Risk sharing"
+            ],
+            "answer": "Risk transference"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 9] Reducing the impact of a negative risk by reducing its probability of occurrence is called:",
+            "options": [
+                "Risk mitigation",
+                "Risk exploitation",
+                "Risk acceptance",
+                "Risk enhancement"
+            ],
+            "answer": "Risk mitigation"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 9] Which positive risk response strategy means doing whatever you can to make sure the positive risk happens?",
+            "options": [
+                "Risk sharing",
+                "Risk enhancement",
+                "Risk exploitation",
+                "Risk acceptance"
+            ],
+            "answer": "Risk exploitation"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 9] Allocating part ownership of a positive risk to another party is called:",
+            "options": [
+                "Risk transference",
+                "Risk sharing",
+                "Risk enhancement",
+                "Risk exploitation"
+            ],
+            "answer": "Risk sharing"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 9] What are unplanned responses to risk events used when the team does not have contingency plans in place?",
+            "options": [
+                "Fallback plans",
+                "Workarounds",
+                "Change requests",
+                "Reserves"
+            ],
+            "answer": "Workarounds"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 9] Risk acceptance can be used as a response strategy for both negative risks and positive risks.",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 10] Which type of power involves using punishment, threats, or other negative approaches to get people to do things?",
+            "options": [
+                "Legitimate power",
+                "Coercive power",
+                "Expert power",
+                "Referent power"
+            ],
+            "answer": "Coercive power"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 10] Getting people to do things based on a formal position of authority is called:",
+            "options": [
+                "Expert power",
+                "Reward power",
+                "Legitimate power",
+                "Referent power"
+            ],
+            "answer": "Legitimate power"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 10] Which type of power is based on a person's own charisma?",
+            "options": [
+                "Expert power",
+                "Referent power",
+                "Reward power",
+                "Legitimate power"
+            ],
+            "answer": "Referent power"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 10] Using personal knowledge and technical expertise to get people to follow suggestions is called:",
+            "options": [
+                "Expert power",
+                "Legitimate power",
+                "Coercive power",
+                "Reward power"
+            ],
+            "answer": "Expert power"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 10] Which of the following is the correct order of the four Project HR Management processes?",
+            "options": [
+                "Plan HR -> Acquire team -> Develop team -> Manage team",
+                "Acquire team -> Plan HR -> Develop team -> Manage team",
+                "Plan HR -> Develop team -> Acquire team -> Manage team",
+                "Plan HR -> Acquire team -> Manage team -> Develop team"
+            ],
+            "answer": "Plan HR -> Acquire team -> Develop team -> Manage team"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 10] What is the main output of Planning HR Management?",
+            "options": [
+                "Project staff assignments",
+                "Human resource plan",
+                "Team performance assessments",
+                "Resource calendars"
+            ],
+            "answer": "Human resource plan"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 10] A matrix that maps the work of the project (WBS) to the people responsible for performing the work (OBS) is called a:",
+            "options": [
+                "RBS",
+                "RAM",
+                "PDM",
+                "PERT"
+            ],
+            "answer": "RAM"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 10] An Organizational Breakdown Structure (OBS) shows which organizational units are responsible for which work items.",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 10] Which document describes when and how people will be added to the project team and taken off it?",
+            "options": [
+                "Project organizational chart",
+                "Staffing management plan",
+                "Risk management plan",
+                "Resource histogram"
+            ],
+            "answer": "Staffing management plan"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 10] A column chart that shows the number of resources assigned to a project over time is called a:",
+            "options": [
+                "Pareto chart",
+                "Control chart",
+                "Resource histogram",
+                "Scatter diagram"
+            ],
+            "answer": "Resource histogram"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 10] In most environments, the 'best' resources are always available when acquiring a project team.",
+            "answer": "false"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 10] Which of the following is NOT listed in the slides as a type of training for Developing the Project Team?",
+            "options": [
+                "On-the-job training",
+                "Classroom training",
+                "Self-training",
+                "Mandatory certification bootcamps"
+            ],
+            "answer": "Mandatory certification bootcamps"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 10] Which of the following is a tool used in Managing the Project Team?",
+            "options": [
+                "Observation and conversation",
+                "Benchmarking",
+                "Make-or-buy analysis",
+                "Pareto chart"
+            ],
+            "answer": "Observation and conversation"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 10] Project roles define 'who does what', while responsibilities define 'who decides what'.",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 11] Experts agree that the greatest threat to the success of any project, especially IT projects, is:",
+            "options": [
+                "Lack of budget",
+                "A failure to communicate",
+                "Poor software tools",
+                "External dependencies"
+            ],
+            "answer": "A failure to communicate"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 11] Approximately what percentage of their time do project managers spend communicating?",
+            "options": [
+                "50%",
+                "70%",
+                "80%",
+                "90%"
+            ],
+            "answer": "90%"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 11] Introverts generally prefer to be praised in private, while extroverts like everyone to hear about their good job.",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 11] In face-to-face communication research cited in the slides, what percentage comes from body language?",
+            "options": [
+                "7%",
+                "35%",
+                "58%",
+                "90%"
+            ],
+            "answer": "58%"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 11] In face-to-face communication research cited in the slides, what percentage comes from the actual words (content) spoken?",
+            "options": [
+                "7%",
+                "35%",
+                "58%",
+                "15%"
+            ],
+            "answer": "7%"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 11] In face-to-face communication, what percentage comes from tone / how the words are said?",
+            "options": [
+                "7%",
+                "35%",
+                "58%",
+                "42%"
+            ],
+            "answer": "35%"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 11] Which of the following is NOT one of the three Project Communication Management processes?",
+            "options": [
+                "Planning communications",
+                "Managing communications",
+                "Controlling communications",
+                "Closing communications"
+            ],
+            "answer": "Closing communications"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 11] A glossary of common terminology can be included in a communications management plan.",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 11] What is highlighted as an important tool specifically for Managing Communications?",
+            "options": [
+                "Performance reporting",
+                "Quality auditing",
+                "SWOT analysis",
+                "Decision trees"
+            ],
+            "answer": "Performance reporting"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 11] What is the main goal of Controlling Communications?",
+            "options": [
+                "To eliminate all informal communication",
+                "To ensure the optimal flow of information throughout the entire project life cycle",
+                "To reduce the number of stakeholders",
+                "To replace face-to-face meetings with emails"
+            ],
+            "answer": "To ensure the optimal flow of information throughout the entire project life cycle"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 11] In Controlling Communications, it is often beneficial to have a facilitator from outside the project team assess how well communications are working.",
+            "answer": "true"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 11] When delivering bad news to sponsors, project managers should only state the problem and avoid recommending solutions.",
+            "answer": "false"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 12] Procurement means acquiring goods and/or services from:",
+            "options": [
+                "An internal department",
+                "An outside source",
+                "The project sponsor",
+                "The PMO"
+            ],
+            "answer": "An outside source"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 12] Your organization hired a specialist in a certain field to provide training for a short period of time. Which reason for outsourcing does this represent?",
+            "options": [
+                "Reducing costs",
+                "Focusing on core business",
+                "Accessing skills and technologies",
+                "Increasing accountability"
+            ],
+            "answer": "Accessing skills and technologies"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 12] What are the four Project Procurement Management processes?",
+            "options": [
+                "Plan -> Conduct -> Control -> Close",
+                "Plan -> Execute -> Monitor -> Archive",
+                "Identify -> Select -> Award -> Close",
+                "Make -> Buy -> Control -> Audit"
+            ],
+            "answer": "Plan -> Conduct -> Control -> Close"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 12] If there is no need to buy any products or services from outside the organization, there is no need to perform the other procurement management processes.",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 12] Which technique is used in Planning Procurements to decide whether to produce an item in-house, buy it from outside, or lease vs. purchase?",
+            "options": [
+                "SWOT analysis",
+                "Make-or-buy analysis",
+                "Weighted scoring model",
+                "PERT analysis"
+            ],
+            "answer": "Make-or-buy analysis"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 12] An item leases for $800/day. To purchase it costs $12,000 plus $400/day operating cost. After how many days do both options cost the same?",
+            "options": [
+                "15 days",
+                "20 days",
+                "30 days",
+                "40 days"
+            ],
+            "answer": "30 days"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 12] An item leases for $200/day. To purchase it costs $6,000 plus $100/day operating cost. After how many days do both options cost the same?",
+            "options": [
+                "30 days",
+                "40 days",
+                "50 days",
+                "60 days"
+            ],
+            "answer": "60 days"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 12] Obtaining seller responses, selecting sellers, and awarding contracts happen during which process?",
+            "options": [
+                "Planning procurements",
+                "Conducting procurements",
+                "Controlling procurements",
+                "Closing procurements"
+            ],
+            "answer": "Conducting procurements"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 12] Oral or written acts or omissions by someone with actual or apparent authority that can act like a written change order are called:",
+            "options": [
+                "Fallback orders",
+                "Constructive change orders",
+                "Negotiated settlements",
+                "Contract baselines"
+            ],
+            "answer": "Constructive change orders"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 12] Contracts are legal relationships, so legal and contracting professionals should be involved in writing and administering them.",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 12] Which tool in Closing Procurements is used to identify lessons learned in the procurement process?",
+            "options": [
+                "Records management system",
+                "Procurement audits",
+                "Make-or-buy analysis",
+                "Balanced scorecard"
+            ],
+            "answer": "Procurement audits"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 12] Which tool provides the ability to easily organize, find, and archive procurement-related documents?",
+            "options": [
+                "Procurement audit",
+                "Negotiated settlement",
+                "Records management system",
+                "Change control board"
+            ],
+            "answer": "Records management system"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 13] In a SWOT analysis, which two factors are INTERNAL to the organization?",
+            "options": [
+                "Strengths and Opportunities",
+                "Strengths and Weaknesses",
+                "Opportunities and Threats",
+                "Weaknesses and Threats"
+            ],
+            "answer": "Strengths and Weaknesses"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 13] In the Dell SWOT analysis example, 'No partnership or strong relationships with computer retailers' was listed as a:",
+            "options": [
+                "Strength",
+                "Weakness",
+                "Opportunity",
+                "Threat"
+            ],
+            "answer": "Weakness"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 13] Mind mapping is a technique that uses branches radiating from a core idea to structure thoughts and ideas, often used for SWOT analysis.",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 13] Which three criteria are used when selecting projects based on 'Broad Organizational Needs'?",
+            "options": [
+                "Scope, time, and cost",
+                "Need, funds, and will",
+                "Risk, return, and payback",
+                "Strength, weakness, and opportunity"
+            ],
+            "answer": "Need, funds, and will"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 13] In a Weighted Scoring Model, the weights assigned to all criteria must add up to:",
+            "options": [
+                "10%",
+                "50%",
+                "100%",
+                "It depends on the number of projects"
+            ],
+            "answer": "100%"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 13] Who developed the Balanced Scorecard methodology?",
+            "options": [
+                "Henry Gantt and Henri Fayol",
+                "Drs. Robert Kaplan and David Norton",
+                "Kaoru Ishikawa and Vilfredo Pareto",
+                "ISO and IEEE"
+            ],
+            "answer": "Drs. Robert Kaplan and David Norton"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 13] Projects with a positive NPV should be considered if financial value is a key criterion because the return exceeds the cost of capital.",
+            "answer": "true"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 13] What is the correct formula for Return on Investment (ROI)?",
+            "options": [
+                "(Total discounted costs - Total discounted benefits) / Discounted costs",
+                "(Total discounted benefits - Total discounted costs) / Discounted costs",
+                "Total discounted benefits / Total discounted costs",
+                "Total costs / Annual cash inflows"
+            ],
+            "answer": "(Total discounted benefits - Total discounted costs) / Discounted costs"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 13] If you invest $100 today and next year it is worth $110, what is your ROI?",
+            "options": [
+                "5%",
+                "10%",
+                "11%",
+                "110%"
+            ],
+            "answer": "10%"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 13] When does the payback period occur?",
+            "options": [
+                "When ROI exceeds 100%",
+                "When net cumulative discounted benefits equal cumulative costs",
+                "At the end of Year 1",
+                "When the project charter is signed"
+            ],
+            "answer": "When net cumulative discounted benefits equal cumulative costs"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 13] Project Integration Management is the same thing as software integration.",
+            "answer": "false"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 13] Which document formally recognizes the existence of a project and provides direction on its objectives and management?",
+            "options": [
+                "Business case",
+                "Project charter",
+                "Kick-off memo",
+                "Statement of Work"
+            ],
+            "answer": "Project charter"
+        },
+        {
+            "type": "true-false",
+            "question": "[Ch 13] A contract can be used in place of a project charter because contracts are easy to read and never change.",
+            "answer": "false"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 13] Which meeting is held right after signing the project charter so stakeholders can meet, clarify roles, review goals, and discuss future plans?",
+            "options": [
+                "Quality audit",
+                "Kick-off meeting",
+                "Change control board meeting",
+                "Procurement closeout"
+            ],
+            "answer": "Kick-off meeting"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 13] In which Project Integration process is the majority of time and money usually spent?",
+            "options": [
+                "Developing the project charter",
+                "Developing the PM plan",
+                "Directing and managing project work",
+                "Closing the project"
+            ],
+            "answer": "Directing and managing project work"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 13] A project baseline is defined as:",
+            "options": [
+                "The initial budget before estimates",
+                "The approved project management plan plus approved changes",
+                "Only the Gantt chart",
+                "The list of rejected change requests"
+            ],
+            "answer": "The approved project management plan plus approved changes"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 13] What is a formal group of people responsible for approving or rejecting changes on a project?",
+            "options": [
+                "Change Control Board (CCB)",
+                "PMO",
+                "Risk Review Team",
+                "Steering Audit Group"
+            ],
+            "answer": "Change Control Board (CCB)"
+        },
+        {
+            "type": "multiple-choice",
+            "question": "[Ch 13] Under the '48-hour policy' for time-sensitive changes, team members can make a decision and then have 48 hours to:",
+            "options": [
+                "Submit a new business case",
+                "Reverse the decision pending senior management approval",
+                "Update the contract with the vendor",
+                "Re-baseline the entire project budget"
+            ],
+            "answer": "Reverse the decision pending senior management approval"
+        }
+    ]
+}
