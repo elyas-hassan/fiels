@@ -1,0 +1,228 @@
+{
+  "id": "CPCS-331-B4",
+  "category": "CPCS-331",
+  "title": "CPCS-331:(Edge Cases, Proofs, Truth Tables & Unification) final_4",
+  "timeLimit": 5400,
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "question": "(CH04) Which environment property means the agent can directly observe all aspects relevant to choosing an action at every time step?",
+      "options": [
+        "Fully observable",
+        "Episodic",
+        "Static",
+        "Single-agent"
+      ],
+      "answer": "Fully observable"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH04) A semi-dynamic environment never changes while the agent deliberates, though the agent's performance score may still change.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH05) Point-breakdown variant: Which four components make up the standard learning agent diagram?",
+      "options": [
+        "Learning element, performance element, critic, problem generator",
+        "Sensors, actuators, frontier, closed set",
+        "Alpha, beta, minimax, heuristic",
+        "Atoms, functors, rules, cut"
+      ],
+      "answer": "Learning element, performance element, critic, problem generator"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH06-07) A goal test in search formulation only checks whether a state is a goal and does not affect the transition model.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH08) When comparing BFS and DFS on a finite graph with a shallow goal at depth 2 and deep dead-end branches of depth 50, what is the main risk of DFS without depth limits?",
+      "options": [
+        "It cannot expand depth 2",
+        "It wastes time exploring deep irrelevant branches before finding the shallow goal",
+        "It requires exponential memory even on a single path",
+        "It automatically converts step costs to zero"
+      ],
+      "answer": "It wastes time exploring deep irrelevant branches before finding the shallow goal"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH09) Iterative Deepening Search (IDS) has the same asymptotic time complexity O(b^d) as BFS on a tree with branching factor b and shallowest goal depth d.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH10) In the 8-puzzle, which statement about h1 (misplaced tiles) and h2 (Manhattan distance) is true?",
+      "options": [
+        "h1 dominates h2",
+        "h2 dominates h1",
+        "Neither is admissible",
+        "h1 is always strictly greater than h2"
+      ],
+      "answer": "h2 dominates h1"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH11) A flat local maximum (plateau) guarantees that simple steepest-ascent Hill Climbing will eventually reach the global maximum.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH12) Hard edge case: In Greedy Best-First Search with graph cycle checking, why can it still fail to find the shortest path?",
+      "options": [
+        "It ignores path cost g(n) and commits to low h(n) detours",
+        "It forbids revisiting any node with h(n) = 0",
+        "It uses a LIFO stack instead of a priority queue",
+        "It requires negative edge weights"
+      ],
+      "answer": "It ignores path cost g(n) and commits to low h(n) detours"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH13) Hard proof check: Suppose h is consistent and h(goal) = 0. Which statement is guaranteed?",
+      "options": [
+        "h is admissible and f(n) is non-decreasing along any path",
+        "h may still overestimate goal distance on non-goal nodes",
+        "A* becomes incomplete on finite graphs",
+        "g(n) always equals h(n)"
+      ],
+      "answer": "h is admissible and f(n) is non-decreasing along any path"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH13) With a consistent heuristic in A* graph search, the first time a node n is popped from the frontier, g(n) is already the optimal cost to n.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH13) Hard numeric check: Edge A->B has cost 4, h(A) = 9, h(B) = 4. Does this edge satisfy consistency h(A) <= c(A, B) + h(B)?",
+      "options": [
+        "Yes (9 <= 4 + 4 is false? Wait: 9 <= 8 is false)",
+        "No, because 9 > 8",
+        "Yes, because 4 + 4 = 8",
+        "Yes, because h(B) < h(A)"
+      ],
+      "answer": "No, because 9 > 8"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH14) Hard edge case: In Alpha-Beta pruning, when does a MIN node trigger a beta cutoff (prune remaining children)?",
+      "options": [
+        "When its current best value v <= alpha",
+        "When its current best value v >= beta",
+        "Whenever alpha = beta",
+        "Only at depth 0"
+      ],
+      "answer": "When its current best value v <= alpha"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH14) Reordering children of MIN and MAX nodes can change how many branches Alpha-Beta prunes without changing the exact root Minimax value.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH15) Which knowledge type is best exemplified by knowing the formula for computing a shortest path, as opposed to stating that Arad connects to Sibiu?",
+      "options": [
+        "Procedural knowledge",
+        "Declarative knowledge",
+        "Episodic knowledge",
+        "Perceptual knowledge"
+      ],
+      "answer": "Procedural knowledge"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH16) A sentence that is false under every truth assignment is a tautology.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH16) Hard truth table: Evaluate (~p -> q) ^ p when p = True and q = False.",
+      "options": [
+        "True",
+        "False",
+        "Undefined",
+        "Equivalent to ~q"
+      ],
+      "answer": "True"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH16) Hard truth table: Evaluate (p ^ q) -> r when p = True, q = False, r = False.",
+      "options": [
+        "True",
+        "False",
+        "Contingent",
+        "Cannot be evaluated"
+      ],
+      "answer": "True"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH16) Affirming the consequent—inferring p from (p -> q) and q—is a valid deductive inference rule.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH17) Which formula means 'No student failed AI' (where S(x) = x is a student, F(x) = x failed AI)?",
+      "options": [
+        "~exists x (S(x) ^ F(x))",
+        "exists x (S(x) ^ ~F(x))",
+        "forall x (S(x) ^ F(x))",
+        "~forall x (S(x) -> F(x))"
+      ],
+      "answer": "~exists x (S(x) ^ F(x))"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH17) 'forall x exists y Loves(x, y)' logically implies 'exists y forall x Loves(x, y)'.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH18) Why is default/commonsense reasoning often modeled as non-monotonic?",
+      "options": [
+        "Because new evidence can override earlier generalizations (e.g., penguins are birds that cannot fly)",
+        "Because it forbids variables and quantifiers",
+        "Because it requires exact probabilities for every clause",
+        "Because it never uses backtracking"
+      ],
+      "answer": "Because new evidence can override earlier generalizations (e.g., penguins are birds that cannot fly)"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH19-20) Hard unification: Does likes(X, pizza) unify with likes(ali, Y)?",
+      "options": [
+        "Yes, with X = ali and Y = pizza",
+        "Yes, only if X = Y",
+        "No, because arities differ",
+        "No, because variables cannot unify with atoms"
+      ],
+      "answer": "Yes, with X = ali and Y = pizza"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH19-20) In Prolog, parent(ali, omar) and child(omar, ali) unify directly without a rule defining their relationship.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH21) Hard recursion trap: Given ancestor(X, Y) :- ancestor(X, Z), parent(Z, Y). as the first clause and parent(ali, omar). as a fact, what happens on ?- ancestor(ali, X).?",
+      "options": [
+        "It prints omar and stops",
+        "It can enter left-recursive infinite loop / stack overflow",
+        "It returns false immediately",
+        "It converts X to an anonymous variable"
+      ],
+      "answer": "It can enter left-recursive infinite loop / stack overflow"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH21) In Prolog, once a variable X is bound to an atom during unification within a goal proof, backtracking can unbind X if an alternative branch is tried.",
+      "answer": "true"
+    }
+  ]
+}
