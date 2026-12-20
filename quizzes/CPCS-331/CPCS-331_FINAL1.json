@@ -1,0 +1,403 @@
+{
+  "id": "CPCS-331",
+  "category": "CPCS-331",
+  "title": "CPCS-331: Artificial Intelligence final_1",
+  "timeLimit": 9000,
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "question": "(CH04) Which PEAS component for an automated taxi includes passengers, traffic, and pedestrians?",
+      "options": [
+        "Performance measure",
+        "Environment",
+        "Actuators",
+        "Sensors"
+      ],
+      "answer": "Environment"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH04) A deterministic environment guarantees that the next state is completely determined by the current state and the agent's action.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH04) Point-breakdown variant: Which four dimensions are part of the standard task-environment classification discussed in CPCS-331?",
+      "options": [
+        "Observable, Deterministic, Episodic, Static",
+        "Admissible, Consistent, Complete, Optimal",
+        "Sound, Complete, Monotonic, Declarative",
+        "Atomic, Factored, Structured, Grounded"
+      ],
+      "answer": "Observable, Deterministic, Episodic, Static"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH05) Which agent architecture maintains an internal state to track aspects of the world not currently visible?",
+      "options": [
+        "Simple reflex agent",
+        "Model-based reflex agent",
+        "Random agent",
+        "Table-driven lookup agent"
+      ],
+      "answer": "Model-based reflex agent"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH05) Goal-based agents are strictly less flexible than simple reflex agents because they cannot adapt to changing goal descriptions without rewriting condition-action rules.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH05) Which agent type is best suited when multiple goal-achieving plans exist and trade-offs in quality or safety must be compared?",
+      "options": [
+        "Simple reflex agent",
+        "Goal-based agent",
+        "Utility-based agent",
+        "Zero-knowledge agent"
+      ],
+      "answer": "Utility-based agent"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH06-07) Point-breakdown variant: Which components formally define a search problem formulation?",
+      "options": [
+        "Initial state, actions, transition model, goal test, and path cost",
+        "Heuristic, beam width, alpha, beta, and closed set",
+        "Facts, rules, quantifiers, unification, and cuts",
+        "Utility, payoff, minimax value, and depth limit"
+      ],
+      "answer": "Initial state, actions, transition model, goal test, and path cost"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH06-07) A state space is identical to a search tree because every state can appear only once.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH08) Which uninformed search strategy uses a LIFO frontier and can fail to terminate in infinite or cyclic state spaces without cycle checking?",
+      "options": [
+        "Breadth-First Search (BFS)",
+        "Depth-First Search (DFS)",
+        "Uniform-Cost Search (UCS)",
+        "A* Search"
+      ],
+      "answer": "Depth-First Search (DFS)"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH08) Breadth-First Search (BFS) is optimal for arbitrary non-uniform positive step costs.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH09) Which uninformed algorithm expands the unexpanded node n with the lowest path cost g(n)?",
+      "options": [
+        "DFS",
+        "IDS",
+        "Uniform-Cost Search (UCS)",
+        "Hill Climbing"
+      ],
+      "answer": "Uniform-Cost Search (UCS)"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH09) Iterative Deepening Search (IDS) combines the space efficiency of DFS with the completeness and (for unit costs) optimality of BFS.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH10) In the 8-puzzle, which heuristic estimates remaining cost by summing each tile's horizontal and vertical distance to its goal position?",
+      "options": [
+        "Misplaced tiles (h1)",
+        "Manhattan distance (h2)",
+        "Straight-line distance (h_SLD)",
+        "Branching factor (b)"
+      ],
+      "answer": "Manhattan distance (h2)"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH10) A heuristic function h(n) must equal 0 at every goal state in standard informed search formulations.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH11) Which failure mode occurs in Hill Climbing when all neighboring states have equal heuristic value and no strictly better move is visible?",
+      "options": [
+        "Admissibility violation",
+        "Plateau / shoulder",
+        "Alpha cutoff",
+        "Unification failure"
+      ],
+      "answer": "Plateau / shoulder"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH11) Hill Climbing is an iterative improvement method that generally keeps a full frontier of all generated nodes in memory like BFS.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH12) Beam Search with beam width w is best described as:",
+      "options": [
+        "A BFS variation that retains only the best w nodes at each level",
+        "A DFS variation that guarantees optimality on cyclic graphs",
+        "Uniform-Cost Search with an admissible heuristic",
+        "Minimax with alpha-beta pruning"
+      ],
+      "answer": "A BFS variation that retains only the best w nodes at each level"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH12) Beam Search is complete because throwing away non-top-w nodes never discards a node on a valid solution path.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH12) Greedy Best-First Search evaluates nodes using which function?",
+      "options": [
+        "f(n) = g(n)",
+        "f(n) = h(n)",
+        "f(n) = g(n) + h(n)",
+        "f(n) = g(n) - h(n)"
+      ],
+      "answer": "f(n) = h(n)"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH12) On the Romania map (Arad to Bucharest), Greedy Best-First Search via Sibiu-Fagaras-Bucharest (440 km) is guaranteed to beat the optimal path via Rimnicu Vilcea and Pitesti (418 km).",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH13) In A* Search, what does f(n) = g(n) + h(n) represent?",
+      "options": [
+        "Actual cost from n to goal only",
+        "Estimated total cost of an optimal solution path through n",
+        "Heuristic error bound only",
+        "Number of expanded ancestors of n"
+      ],
+      "answer": "Estimated total cost of an optimal solution path through n"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH13) In A* Search, you should stop as soon as a goal node is enqueued into the priority queue, before it is dequeued.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH13) Hard admissibility check: A heuristic h is admissible if for every node n, which inequality holds (where h*(n) is true cost to nearest goal)?",
+      "options": [
+        "h(n) >= h*(n)",
+        "0 <= h(n) <= h*(n)",
+        "h(n) = g(n) + h*(n)",
+        "h(n) > g(n)"
+      ],
+      "answer": "0 <= h(n) <= h*(n)"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH13) Consistency (monotonicity) requires that for every node n and successor n' via action a:",
+      "options": [
+        "h(n) <= c(n, a, n') + h(n')",
+        "h(n) >= c(n, a, n') + h(n')",
+        "g(n) <= h(n')",
+        "f(n') < f(n)"
+      ],
+      "answer": "h(n) <= c(n, a, n') + h(n')"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH13) If a heuristic is consistent, f(n) values along any path are non-decreasing.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH14) In adversarial search, what is the objective of MAX versus MIN in a zero-sum game?",
+      "options": [
+        "Both maximize utility",
+        "MAX maximizes utility while MIN minimizes MAX's utility",
+        "MAX minimizes utility while MIN maximizes utility",
+        "Neither uses a utility function"
+      ],
+      "answer": "MAX maximizes utility while MIN minimizes MAX's utility"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH14) Alpha-beta pruning changes the exact Minimax value computed at the root when the tree is evaluated left-to-right.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH14) Medium trace: A MAX root has two MIN children. Child 1 has leaves (3, 12, 8); Child 2's first leaf is 2. What value does MAX select at the root?",
+      "options": [
+        "2",
+        "3",
+        "8",
+        "12"
+      ],
+      "answer": "3"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH15) Point-breakdown variant: Which six characteristics are listed for an ideal Knowledge Representation (KR) language?",
+      "options": [
+        "Representational adequacy, clear syntax/semantics, inferential adequacy, inferential efficiency, naturalness, consistency",
+        "Observability, determinism, episodicity, staticness, discreteness, agency",
+        "Soundness, completeness, admissibility, consistency, optimality, pruning",
+        "Atoms, numbers, variables, functors, cuts, backtracking"
+      ],
+      "answer": "Representational adequacy, clear syntax/semantics, inferential adequacy, inferential efficiency, naturalness, consistency"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH15) Procedural knowledge describes 'what is true about facts and relationships,' whereas declarative knowledge describes 'how to perform a task.'",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH15) A temperature sensor reading of 28°C in a room is an example of which knowledge type?",
+      "options": [
+        "A priori knowledge",
+        "A posteriori knowledge",
+        "Procedural knowledge",
+        "Counterfactual knowledge"
+      ],
+      "answer": "A posteriori knowledge"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH16) Which sentence is NOT a proposition in propositional logic?",
+      "options": [
+        "1 + 0 = 1",
+        "The Moon is made of green cheese.",
+        "What time is it?",
+        "520 < 111"
+      ],
+      "answer": "What time is it?"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH16) The contrapositive of p -> q is logically equivalent to ~q -> ~p.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH16) Under what truth assignment is the implication p -> q FALSE?",
+      "options": [
+        "p is T and q is T",
+        "p is T and q is F",
+        "p is F and q is T",
+        "p is F and q is F"
+      ],
+      "answer": "p is T and q is F"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH16) Which inference rule derives q from p and (p -> q)?",
+      "options": [
+        "Modus tollens",
+        "Modus ponens",
+        "Disjunctive syllogism",
+        "Addition"
+      ],
+      "answer": "Modus ponens"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH16) A compound proposition that is always true under every truth assignment is called a contradiction.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH17) What is the negation of 'Every student in this class has taken Java' (forall x J(x))?",
+      "options": [
+        "forall x ~J(x)",
+        "exists x ~J(x)",
+        "exists x J(x)",
+        "~(exists x J(x))"
+      ],
+      "answer": "exists x ~J(x)"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH17) In predicate logic, a predicate returns a truth value whereas a function returns an object.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH17) Which formula expresses 'Everybody loves somebody' using L(x, y)?",
+      "options": [
+        "exists y forall x L(x, y)",
+        "forall x exists y L(x, y)",
+        "forall x forall y L(x, y)",
+        "exists x exists y L(x, y)"
+      ],
+      "answer": "forall x exists y L(x, y)"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH18) Which reasoning method reasons from effects/observations to plausible causes (e.g., computer troubleshooting)?",
+      "options": [
+        "Deductive reasoning",
+        "Inductive reasoning",
+        "Abductive reasoning",
+        "Monotonic reasoning"
+      ],
+      "answer": "Abductive reasoning"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH18) Propositional and predicate logic support monotonic reasoning, meaning adding new facts/rules does not invalidate existing conclusions.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH19-20) In Prolog syntax, how is the Horn clause forall X [(student(X) ^ takes(X, cpcs331)) -> passes_exam(X)] written?",
+      "options": [
+        "passes_exam(X) :- student(X), takes(X, cpcs331).",
+        "student(X), takes(X, cpcs331) :- passes_exam(X).",
+        "passes_exam(X) -> student(X); takes(X, cpcs331).",
+        "forall(X, passes_exam(X))."
+      ],
+      "answer": "passes_exam(X) :- student(X), takes(X, cpcs331)."
+    },
+    {
+      "type": "true-false",
+      "question": "(CH19-20) In Prolog, variables typically start with an uppercase letter or underscore, while atoms are lowercase or single-quoted.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH19-20) Hard trace: Given only facts bigger(elephant, horse), bigger(horse, donkey), bigger(donkey, dog), what does ?- bigger(elephant, monkey). return without a transitivity rule?",
+      "options": [
+        "true.",
+        "false.",
+        "X = monkey.",
+        "Syntax error."
+      ],
+      "answer": "false."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH21) Which Prolog mechanism saves choice points and unwinds variable bindings when a branch fails or more solutions are requested?",
+      "options": [
+        "Hashing",
+        "Backtracking",
+        "Memoization",
+        "Alpha pruning"
+      ],
+      "answer": "Backtracking"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH21) In SWI-Prolog, pressing ';' at a query prompt asks the interpreter to search for alternative solutions via backtracking.",
+      "answer": "true"
+    }
+  ]
+}
+
+
+Want me to generate **Batch 2** (harder numeric/trace MCQs & T/F variants for A*, Romania/8-puzzle, Minimax/Alpha-Beta, truth tables, and recursive Prolog rules)?
