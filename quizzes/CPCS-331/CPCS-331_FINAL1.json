@@ -198,17 +198,6 @@
       "answer": "0 <= h(n) <= h*(n)"
     },
     {
-      "type": "multiple-choice",
-      "question": "(CH13) Consistency (monotonicity) requires that for every node n and successor n' via action a:",
-      "options": [
-        "h(n) <= c(n, a, n') + h(n')",
-        "h(n) >= c(n, a, n') + h(n')",
-        "g(n) <= h(n')",
-        "f(n') < f(n)"
-      ],
-      "answer": "h(n) <= c(n, a, n') + h(n')"
-    },
-    {
       "type": "true-false",
       "question": "(CH13) If a heuristic is consistent, f(n) values along any path are non-decreasing.",
       "answer": "true"
