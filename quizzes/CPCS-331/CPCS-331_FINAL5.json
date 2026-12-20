@@ -1,0 +1,174 @@
+{
+  "id": "CPCS-331-B5",
+  "category": "CPCS-331",
+  "title": "CPCS-331:(Graph vs Tree, Dominance Traps & Prolog Queries)final_5",
+  "timeLimit": 5400,
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "question": "(CH04) In a partially observable environment, what is the main reason an agent cannot rely solely on its latest sensor reading?",
+      "options": [
+        "Relevant world state may be hidden or unmeasured at that instant",
+        "Sensors never return numbers",
+        "Actions have zero effect on the world",
+        "The performance measure is undefined"
+      ],
+      "answer": "Relevant world state may be hidden or unmeasured at that instant"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH05) A reflex agent with state can disambiguate two identical current percepts if its internal state remembers past events.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH06-07) What is the key structural difference between a search tree and a state-space graph?",
+      "options": [
+        "A search tree can contain duplicate states along different branches; a state-space graph represents each distinct state once",
+        "A state-space graph cannot represent cycles",
+        "A search tree never has a root node",
+        "There is no difference"
+      ],
+      "answer": "A search tree can contain duplicate states along different branches; a state-space graph represents each distinct state once"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH08) Graph search with a closed/explored set always prevents revisiting states that were already expanded.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH09) When comparing Uniform-Cost Search (UCS) and BFS on a graph where every edge cost is 5, how do their expansion orders compare (ignoring ties)?",
+      "options": [
+        "They expand nodes in essentially the same cost/depth order",
+        "UCS turns into DFS",
+        "BFS becomes incomplete",
+        "UCS requires a heuristic h(n)"
+      ],
+      "answer": "They expand nodes in essentially the same cost/depth order"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH10) If h1 and h2 are both admissible, then max(h1(n), h2(n)) is also admissible.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH10) Point-breakdown variant: Which two properties are most commonly tested together for an A* heuristic h(n)?",
+      "options": [
+        "Admissibility and consistency (monotonicity)",
+        "Observability and episodicity",
+        "Soundness and unification",
+        "Alpha and beta cutoffs"
+      ],
+      "answer": "Admissibility and consistency (monotonicity)"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH11) Simulated annealing always accepts uphill moves with probability 0 once temperature drops below 1.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH12) Hard trap: In Beam Search with beam width w = 2, if both surviving nodes at depth k lead to dead ends, what happens?",
+      "options": [
+        "Beam Search automatically backtracks to depth k-1 and tries the discarded nodes",
+        "Beam Search fails to find a solution unless a broader search is used",
+        "Beam Search converts to A*",
+        "Beam Search sets h(n) = 0 for all remaining nodes"
+      ],
+      "answer": "Beam Search fails to find a solution unless a broader search is used"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH13) Hard trace: Node X has g(X) = 6, h(X) = 10. Node Y has g(Y) = 11, h(Y) = 4. Which node has the smaller f-cost in A*?",
+      "options": [
+        "Node Y (f = 15)",
+        "Node X (f = 16)",
+        "Tie (both 10)",
+        "Cannot tell without goal state"
+      ],
+      "answer": "Node Y (f = 15)"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH13) Under A* tree search with an admissible heuristic, a suboptimal goal node can never be expanded before an optimal goal node.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH14) Hard trace: A MAX node has already seen beta-equivalent cutoff? No—at a MIN node with beta = 7, the first child returns 9 and the second child returns 5. What is the MIN node's updated value?",
+      "options": [
+        "9",
+        "7",
+        "5",
+        "-infinity"
+      ],
+      "answer": "5"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH14) Alpha-Beta pruning is only applicable to two-player games with chance nodes (expectimax), not deterministic zero-sum games.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH15) Which KR concern focuses on how fast an inference engine can derive answers from a knowledge base?",
+      "options": [
+        "Inferential efficiency",
+        "Naturalness",
+        "Static observability",
+        "Episodic grouping"
+      ],
+      "answer": "Inferential efficiency"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH16) Double negation elimination states that ~~p is logically equivalent to p.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH16) Which compound statement is a tautology?",
+      "options": [
+        "p ^ ~p",
+        "p v ~p",
+        "p -> ~p",
+        "p <-> ~p"
+      ],
+      "answer": "p v ~p"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH17) Which formula represents 'Some students did not pass AI' (S(x) = student, P(x) = passed AI)?",
+      "options": [
+        "exists x (S(x) ^ ~P(x))",
+        "forall x (S(x) -> ~P(x))",
+        "~exists x (S(x) ^ P(x))",
+        "forall x (~S(x) v P(x))"
+      ],
+      "answer": "exists x (S(x) ^ ~P(x))"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH18) Abductive inference is guaranteed to be sound (truth-preserving) in the same way as modus ponens.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH19-20) In Prolog, which term is a variable rather than an atom?",
+      "options": [
+        "cpcs331",
+        "exam_1",
+        "Result",
+        "'Result'"
+      ],
+      "answer": "Result"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH21) In Prolog, if a goal has multiple matching clauses, the interpreter tries them in top-to-bottom order as they appear in the file.",
+      "answer": "true"
+    }
+  ]
+}
