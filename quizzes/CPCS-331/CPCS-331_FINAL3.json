@@ -1,0 +1,314 @@
+{
+  "id": "CPCS-331-B3",
+  "category": "CPCS-331",
+  "title": "CPCS-331: (PEAS, Search Traps, Equivalences & Prolog) final_3",
+  "timeLimit": 5400,
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "question": "(CH04) For an automated chess-playing agent, which environment classification is most accurate?",
+      "options": [
+        "Fully observable, deterministic, sequential, discrete, adversarial",
+        "Partially observable, stochastic, episodic, continuous, single-agent",
+        "Partially observable, deterministic, episodic, discrete, cooperative",
+        "Fully observable, stochastic, sequential, continuous, single-agent"
+      ],
+      "answer": "Fully observable, deterministic, sequential, discrete, adversarial"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH04) An episodic task environment requires the agent to plan multi-step sequences because the current episode's outcome depends on choices from earlier episodes.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH04) Point-breakdown variant: What are the four letters of PEAS in order?",
+      "options": [
+        "Performance, Environment, Actuators, Sensors",
+        "Perception, Execution, Actions, State",
+        "Planning, Environment, Agents, Search",
+        "Policy, Evaluation, Attributes, States"
+      ],
+      "answer": "Performance, Environment, Actuators, Sensors"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH05) Which agent type reacts strictly to the current percept using condition-action rules without maintaining an internal state?",
+      "options": [
+        "Model-based reflex agent",
+        "Simple reflex agent",
+        "Goal-based agent",
+        "Utility-based agent"
+      ],
+      "answer": "Simple reflex agent"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH05) Adding a search or planning module to a goal-based agent allows it to evaluate candidate action sequences before acting.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH06-07) In a state-space search formulation, what does the transition model Result(s, a) return?",
+      "options": [
+        "The heuristic estimate h(s)",
+        "The successor state resulting from taking action a in state s",
+        "The total path cost from the root",
+        "Whether s is a goal state"
+      ],
+      "answer": "The successor state resulting from taking action a in state s"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH06-07) A path cost function is typically assumed to be the sum of non-negative step costs along a path.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH08) Which uninformed algorithm is complete on finite graphs with cycle checks and optimal when all step costs are equal (e.g., 1)?",
+      "options": [
+        "Depth-First Search (DFS)",
+        "Breadth-First Search (BFS)",
+        "Hill Climbing",
+        "Beam Search"
+      ],
+      "answer": "Breadth-First Search (BFS)"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH08) Depth-First Search (DFS) has space complexity O(b * m), where m is the maximum depth of the search tree.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH09) In Depth-Limited Search (DLS) with depth limit l, when is DLS incomplete?",
+      "options": [
+        "Whenever the graph has no cycles",
+        "When the shallowest goal state has depth d > l",
+        "Whenever step costs are all 1",
+        "When the branching factor is 1"
+      ],
+      "answer": "When the shallowest goal state has depth d > l"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH09) Why does Iterative Deepening Search (IDS) not waste as much work as critics fear when repeating shallower levels?",
+      "options": [
+        "It caches every expanded node in a hash table",
+        "Most nodes in an exponential tree are at the deepest level, so earlier levels are a small fraction",
+        "It skips the root on iterations after depth 0",
+        "It uses a heuristic to prune dead branches"
+      ],
+      "answer": "Most nodes in an exponential tree are at the deepest level, so earlier levels are a small fraction"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH10) A heuristic function h(n) can be computed purely from the problem definition without domain knowledge and still outperform uninformed search.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH10) In the 8-puzzle, if 5 tiles are out of their goal positions (excluding the blank), what is h1 (misplaced tiles)?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": "5"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH11) Which local search variant accepts some uphill moves at first and gradually lowers randomness (temperature) to escape local optima?",
+      "options": [
+        "Simulated annealing",
+        "Uniform-Cost Search",
+        "Alpha-Beta pruning",
+        "Forward chaining"
+      ],
+      "answer": "Simulated annealing"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH11) A ridge in a state-space landscape can cause standard greedy Hill Climbing to stall even when a path to a higher state exists.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH12) Hard trace: In Greedy Best-First Search, suppose node A has g=100, h=10 and node B has g=5, h=12. Which node is preferred next?",
+      "options": [
+        "Node A",
+        "Node B",
+        "Tie-broken by g(n) only",
+        "Neither; both are pruned"
+      ],
+      "answer": "Node A"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH12) Beam Search with beam width w = 1 is equivalent to Greedy Best-First Search when all nodes at a depth are compared.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH13) Hard numeric trace: Path S->A (cost 2), A->G (cost 7), with h(A)=6 and h(G)=0. What is f(A)?",
+      "options": [
+        "2",
+        "8",
+        "9",
+        "15"
+      ],
+      "answer": "8"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH13) If a node n has g(n) = 12 and h(n) = 15, and the best goal found so far has cost 24, is A* guaranteed to expand n under an admissible heuristic?",
+      "options": [
+        "Yes, because h(n) > 0",
+        "No, because f(n) = 27 > 24 so n cannot beat the incumbent",
+        "Yes, because g(n) < 24",
+        "Only if beam width is 1"
+      ],
+      "answer": "No, because f(n) = 27 > 24 so n cannot beat the incumbent"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH13) Overestimating h(n) on some nodes can cause A* to return a suboptimal solution path.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH14) In Minimax, when MAX evaluates a node whose children have backed-up values [3, -5, 2], what value does MAX propagate upward?",
+      "options": [
+        "-5",
+        "2",
+        "3",
+        "0"
+      ],
+      "answer": "3"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH14) In Alpha-Beta pruning, updating alpha only happens at MAX nodes, and updating beta only happens at MIN nodes.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH14) Point-breakdown variant: What are the initial values of alpha and beta at the start of Alpha-Beta search?",
+      "options": [
+        "alpha = -infinity, beta = +infinity",
+        "alpha = 0, beta = 1",
+        "alpha = +infinity, beta = -infinity",
+        "alpha = -1, beta = 1"
+      ],
+      "answer": "alpha = -infinity, beta = +infinity"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH15) Which KR property refers to how easily domain experts can read, write, and verify statements in the representation?",
+      "options": [
+        "Naturalness",
+        "Consistency",
+        "Completeness",
+        "Admissibility"
+      ],
+      "answer": "Naturalness"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH16) A biconditional p <-> q is true precisely when p and q have the same truth value.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH16) Which formula is logically equivalent to p -> q?",
+      "options": [
+        "p ^ ~q",
+        "~p v q",
+        "~p ^ q",
+        "p v q"
+      ],
+      "answer": "~p v q"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH16) Given (p v q) and ~p, which inference rule yields q?",
+      "options": [
+        "Disjunctive syllogism",
+        "Modus ponens",
+        "Double negation",
+        "Absorption"
+      ],
+      "answer": "Disjunctive syllogism"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH16) ~(p v q) is logically equivalent to ~p ^ ~q by De Morgan's Law.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH17) What is the negation of exists x (P(x) ^ Q(x))?",
+      "options": [
+        "forall x (~P(x) ^ ~Q(x))",
+        "forall x (~P(x) v ~Q(x))",
+        "exists x (~P(x) v ~Q(x))",
+        "~(forall x (P(x) v Q(x)))"
+      ],
+      "answer": "forall x (~P(x) v ~Q(x))"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH17) In 'forall x (Man(x) -> Mortal(x))', x is a bound variable.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH18) Point-breakdown variant: Which three main reasoning categories are commonly contrasted in AI logic courses?",
+      "options": [
+        "Deductive, inductive, and abductive reasoning",
+        "BFS, DFS, and UCS reasoning",
+        "Alpha, beta, and gamma reasoning",
+        "Atomic, factored, and episodic reasoning"
+      ],
+      "answer": "Deductive, inductive, and abductive reasoning"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH18) Non-monotonic reasoning allows previously derived conclusions to be retracted when new, more specific information arrives.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH19-20) Which of the following is a valid Prolog fact?",
+      "options": [
+        "likes(ali, pizza) :-",
+        "likes(ali, pizza).",
+        "Likes(ali, pizza).",
+        "likes(ali, pizza)?"
+      ],
+      "answer": "likes(ali, pizza)."
+    },
+    {
+      "type": "true-false",
+      "question": "(CH19-20) In Prolog, unify(X, Y) succeeds when X and Y can be made identical by consistent variable substitutions.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH21) Hard trace: Given edge(a, b), edge(b, c), edge(b, d), and path(X, Y) :- edge(X, Y). / path(X, Y) :- edge(X, Z), path(Z, Y). How many distinct answers can ?- path(a, Y). produce on backtracking?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "answer": "3"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH21) In Prolog, putting the recursive rule before the base case never changes execution order or termination behavior.",
+      "answer": "false"
+    }
+  ]
+}
