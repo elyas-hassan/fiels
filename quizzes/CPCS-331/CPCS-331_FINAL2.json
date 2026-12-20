@@ -1,0 +1,380 @@
+{
+  "id": "CPCS-331-B2",
+  "category": "CPCS-331",
+  "title": "CPCS-331:(Hard Traces, Numeric, Logic & Prolog) final_2",
+  "timeLimit": 5400,
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "question": "(CH04) For an automated taxi, which set of properties correctly classifies its task environment?",
+      "options": [
+        "Fully observable, deterministic, episodic, static",
+        "Partially observable, stochastic, sequential, dynamic",
+        "Fully observable, stochastic, episodic, static",
+        "Partially observable, deterministic, episodic, dynamic"
+      ],
+      "answer": "Partially observable, stochastic, sequential, dynamic"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH04) A crossword puzzle is a single-agent, static, discrete, and fully observable task environment.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH05) In a learning agent, which component is responsible for suggesting exploratory actions that may lead to new and informative experiences?",
+      "options": [
+        "Critic",
+        "Performance element",
+        "Learning element",
+        "Problem generator"
+      ],
+      "answer": "Problem generator"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH05) The critic component of a learning agent directly chooses the external action sent to the actuators.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH08) If branching factor b = 3 and shallowest goal depth d = 4, how many nodes are at depth 4 alone in a full search tree (root at depth 0)?",
+      "options": [
+        "12",
+        "27",
+        "64",
+        "81"
+      ],
+      "answer": "81"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH08) Which complexity pair correctly describes Breadth-First Search (BFS) with branching factor b and shallowest goal depth d?",
+      "options": [
+        "Time O(bd), Space O(bd)",
+        "Time O(b^d), Space O(bd)",
+        "Time O(b^d), Space O(b^d)",
+        "Time O(d^b), Space O(b)"
+      ],
+      "answer": "Time O(b^d), Space O(b^d)"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH09) Uniform-Cost Search (UCS) is guaranteed to terminate on graphs with zero-cost or negative-cost cycles without cycle handling.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH09) In Iterative Deepening Search (IDS), what is the space complexity for branching factor b and goal depth d?",
+      "options": [
+        "O(b^d)",
+        "O(b * d)",
+        "O(b^(d/2))",
+        "O(d^2)"
+      ],
+      "answer": "O(b * d)"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH10) In the 8-puzzle, if tile 1 is at (0,0) and its goal is (1,2), what is tile 1's contribution to Manhattan distance (h2)?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": "3"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH10) Manhattan distance (h2) dominates misplaced tiles (h1) because h2(n) >= h1(n) for every state n while both remain admissible.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH11) In steepest-ascent Hill Climbing, a state that is better than all its immediate neighbors but worse than a distant global optimum is called a:",
+      "options": [
+        "Ridge",
+        "Local maximum (or local minimum for cost minimization)",
+        "Global optimum",
+        "Consistent node"
+      ],
+      "answer": "Local maximum (or local minimum for cost minimization)"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH11) Random-restart Hill Climbing reduces the chance of getting stuck forever in a local optimum by restarting from different initial states.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH12) Hard trace: Starting from Arad (h_SLD=366), neighbors are Sibiu (h=253), Timisoara (h=329), and Zerind (h=374). Which node does Greedy Best-First Search expand next?",
+      "options": [
+        "Arad",
+        "Sibiu",
+        "Timisoara",
+        "Zerind"
+      ],
+      "answer": "Sibiu"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH12) With beam width w = 2, a level produces 5 successor nodes with heuristics [4, 9, 2, 7, 5] (lower is better). Which heuristic values survive into the next beam?",
+      "options": [
+        "[4, 9]",
+        "[2, 4]",
+        "[2, 5]",
+        "[7, 9]"
+      ],
+      "answer": "[2, 4]"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH13) When h(n) = 0 for all nodes, A* Search behaves identically to Uniform-Cost Search (UCS).",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH13) Hard numeric trace: From Arad to Sibiu costs 140, and from Sibiu to Rimnicu Vilcea costs 80. Given h_SLD(Rimnicu Vilcea) = 193, what is f(Rimnicu Vilcea) in A*?",
+      "options": [
+        "220",
+        "273",
+        "333",
+        "413"
+      ],
+      "answer": "413"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH13) Hard numeric trace: Arad->Sibiu (140)->Fagaras (99), with h_SLD(Fagaras) = 176. What is f(Fagaras) in A*?",
+      "options": [
+        "239",
+        "316",
+        "415",
+        "440"
+      ],
+      "answer": "415"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH13) If a heuristic is h(n) = 10, step cost c(n, a, n') = 3, and h(n') = 5, does this edge violate consistency?",
+      "options": [
+        "No, because 10 <= 3 + 5",
+        "Yes, because 10 > 3 + 5",
+        "No, because h(n') < h(n)",
+        "Cannot be determined without g(n)"
+      ],
+      "answer": "Yes, because 10 > 3 + 5"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH13) Every admissible heuristic is automatically consistent.",
+      "answer": "false"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH13) Every consistent heuristic (with h(goal) = 0) is admissible.",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH14) In Alpha-Beta pruning, when can the remaining children of a MIN node be pruned?",
+      "options": [
+        "When v <= alpha",
+        "When v >= beta",
+        "When alpha = -infinity",
+        "When v = 0"
+      ],
+      "answer": "When v <= alpha"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH14) Hard trace: A MAX root has two MIN children. Child 1 has leaves (4, 1, 7). Child 2 has leaves (2, 9, 5). Which leaves in Child 2 can be pruned during left-to-right Alpha-Beta search?",
+      "options": [
+        "None",
+        "Only leaf 5",
+        "Leaves 9 and 5",
+        "All three leaves (2, 9, 5)"
+      ],
+      "answer": "None"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH14) Hard trace: A MAX root has two MIN children. Child 1 has leaves (6, 9, 8). Child 2 has leaves (3, 12, 10). After evaluating Child 1 (value 6) and the first leaf of Child 2 (value 3), what happens?",
+      "options": [
+        "Alpha = 6, v = 3 <= alpha, so leaves 12 and 10 are pruned",
+        "Beta = 6, v = 3 >= beta, so leaves 12 and 10 are pruned",
+        "No pruning occurs; leaf 12 must be checked",
+        "Root selects 3"
+      ],
+      "answer": "Alpha = 6, v = 3 <= alpha, so leaves 12 and 10 are pruned"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH14) With perfect move ordering, Alpha-Beta pruning reduces the effective branching factor from b to approximately sqrt(b).",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH15) Which KR property measures whether the language can represent all the distinctions needed for the domain?",
+      "options": [
+        "Inferential efficiency",
+        "Representational adequacy",
+        "Naturalness",
+        "Consistency"
+      ],
+      "answer": "Representational adequacy"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH16) By De Morgan's Law, ~(p ^ q) is logically equivalent to ~p ^ ~q.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH16) If p = True, q = False, r = True, what is the truth value of (p -> q) v (q -> r)?",
+      "options": [
+        "True",
+        "False",
+        "Undecidable",
+        "Contingent"
+      ],
+      "answer": "True"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH16) Which inference rule derives ~p from ~q and (p -> q)?",
+      "options": [
+        "Modus ponens",
+        "Modus tollens",
+        "Hypothetical syllogism",
+        "Simplification"
+      ],
+      "answer": "Modus tollens"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH16) Which inference rule combines (p -> q) and (q -> r) to conclude (p -> r)?",
+      "options": [
+        "Hypothetical syllogism",
+        "Disjunctive syllogism",
+        "Conjunction",
+        "Resolution"
+      ],
+      "answer": "Hypothetical syllogism"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH16) The converse of p -> q is q -> p, and it is logically equivalent to p -> q.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH17) Let domain be integers. What is the truth value of: forall x exists y (x + y = 0)?",
+      "options": [
+        "True",
+        "False",
+        "True only for x = 0",
+        "Undefined"
+      ],
+      "answer": "True"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH17) Let domain be integers. What is the truth value of: exists y forall x (x + y = 0)?",
+      "options": [
+        "True",
+        "False",
+        "True only for y = 0",
+        "Undefined"
+      ],
+      "answer": "False"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH17) Quantifier order never affects the truth value of a nested statement with one universal and one existential quantifier.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH18) Point-breakdown variant: Which reasoning style guarantees a true conclusion if all premises are true and the inference rules are valid?",
+      "options": [
+        "Deductive reasoning",
+        "Inductive reasoning",
+        "Abductive reasoning",
+        "Analogical reasoning"
+      ],
+      "answer": "Deductive reasoning"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH18) In inductive reasoning, observing 50 white swans makes it deductively certain that the 51st swan is white.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH19-20) In Prolog, what does the comma operator (,) inside the body of a rule mean?",
+      "options": [
+        "Logical OR (disjunction)",
+        "Logical AND (conjunction)",
+        "Logical NOT (negation)",
+        "Implication (if)"
+      ],
+      "answer": "Logical AND (conjunction)"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH19-20) In Prolog, what does the semicolon operator (;) inside the body of a rule mean?",
+      "options": [
+        "Logical AND",
+        "Logical OR",
+        "End of clause",
+        "Comment"
+      ],
+      "answer": "Logical OR"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH19-20) Every Prolog clause (fact or rule) must end with a period (.).",
+      "answer": "true"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH21) Given rules: is_bigger(X, Y) :- bigger(X, Y). and is_bigger(X, Y) :- bigger(X, Z), is_bigger(Z, Y). Why is the first rule essential?",
+      "options": [
+        "It prevents backtracking",
+        "It serves as the base case so recursion can terminate",
+        "It converts variables into atoms",
+        "It sorts the knowledge base alphabetically"
+      ],
+      "answer": "It prevents backtracking"
+    },
+    {
+      "type": "true-false",
+      "question": "(CH21) In Prolog, the order of rules and subgoals in a knowledge base does not affect whether a recursive rule can enter an infinite loop.",
+      "answer": "false"
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH21) Hard trace: Given parent(ali, omar), parent(omar, khaled), parent(khaled, saad), and ancestor(X, Y) :- parent(X, Y). / ancestor(X, Y) :- parent(X, Z), ancestor(Z, Y). What does ?- ancestor(ali, saad). return?",
+      "options": [
+        "true.",
+        "false.",
+        "X = omar.",
+        "Error: singleton variable"
+      ],
+      "answer": "true."
+    },
+    {
+      "type": "multiple-choice",
+      "question": "(CH21) What does the anonymous variable (_) do in a Prolog query like ?- parent(ali, _).?",
+      "options": [
+        "Forces unification with the atom 'null'",
+        "Matches any single value without binding or reporting it in the output",
+        "Deletes the matching fact from the database",
+        "Causes a syntax error"
+      ],
+      "answer": "Matches any single value without binding or reporting it in the output"
+    }
+  ]
+}
