@@ -1,20 +1,5 @@
 {
   "events": [
-    {
-  "id": "evt-388",
-  "title": "CPCS-324 Lab Work",
-  "description": "Lab Work",
-  "endTime": "2026-12-20T23:59:00",
-  "type": "assignment",
-  "courseCode": "CPCS-324",
-  "section": "ALL"
-},
-
-
-
-
-
-
 
 
 
@@ -45,24 +30,6 @@
       "courseCode": "MONEY",
       "section": "ALL"
     },
-  {"id":"evt-312","title":"CPCS-302 Final Exam","description":"Final Exam | 11:00 AM - 1:00 PM","endTime":"2026-12-20T13:00:00","type":"exam","courseCode":"CPCS-302","section":"ALL"},
-  {"id":"evt-313","title":"CPIS-334 Final Exam","description":"Final Exam | 11:00 AM - 1:00 PM","endTime":"2026-12-20T13:00:00","type":"exam","courseCode":"CPIS-334","section":"ALL"},
-  {"id":"evt-314","title":"CPCS-301 Final Exam","description":"Final Exam | 1:30 PM - 3:30 PM","endTime":"2026-12-20T15:30:00","type":"exam","courseCode":"CPCS-301","section":"ALL"},
-  {"id":"evt-315","title":"CPIS-357 Final Exam","description":"Final Exam | 1:30 PM - 3:30 PM","endTime":"2026-12-20T15:30:00","type":"exam","courseCode":"CPIS-357","section":"ALL"},
-  {"id":"evt-316","title":"CPIT-260 Final Exam","description":"Final Exam | 1:30 PM - 3:30 PM","endTime":"2026-12-20T15:30:00","type":"exam","courseCode":"CPIT-260","section":"ALL"},
-
-  {"id":"evt-317","title":"CPIS-320 Final Exam","description":"Final Exam | 8:30 AM - 10:30 AM","endTime":"2026-12-21T10:30:00","type":"exam","courseCode":"CPIS-320","section":"ALL"},
-  {"id":"evt-318","title":"CPIS-420 Final Exam","description":"Final Exam | 11:00 AM - 1:00 PM","endTime":"2026-12-21T13:00:00","type":"exam","courseCode":"CPIS-420","section":"ALL"},
-  {"id":"evt-319","title":"CPIT-405 Final Exam","description":"Final Exam | 11:00 AM - 1:00 PM","endTime":"2026-12-21T13:00:00","type":"exam","courseCode":"CPIT-405","section":"ALL"},
-  {"id":"evt-320","title":"CS-201 Final Exam","description":"Final Exam | 11:00 AM - 1:00 PM","endTime":"2026-12-21T13:00:00","type":"exam","courseCode":"CS-201","section":"ALL"},
-
-  {"id":"evt-321","title":"CPIT-380 Final Exam","description":"Final Exam | 8:30 AM - 10:30 AM","endTime":"2026-12-22T10:30:00","type":"exam","courseCode":"CPIT-380","section":"ALL"},
-  {"id":"evt-322","title":"CPIT-475 Final Exam","description":"Final Exam | 8:30 AM - 10:30 AM","endTime":"2026-12-22T10:30:00","type":"exam","courseCode":"CPIT-475","section":"ALL"},
-  {"id":"evt-323","title":"CPIS-351 Final Exam","description":"Final Exam | 11:00 AM - 1:00 PM","endTime":"2026-12-22T13:00:00","type":"exam","courseCode":"CPIS-351","section":"ALL"},
-  {"id":"evt-324","title":"CPIS-380 Final Exam","description":"Final Exam | 11:00 AM - 1:00 PM","endTime":"2026-12-22T13:00:00","type":"exam","courseCode":"CPIS-380","section":"ALL"},
-  {"id":"evt-325","title":"CPIT-250 Final Exam","description":"Final Exam | 11:00 AM - 1:00 PM","endTime":"2026-12-22T13:00:00","type":"exam","courseCode":"CPIT-250","section":"ALL"},
-  {"id":"evt-326","title":"CPCS-331 Final Exam","description":"Final Exam | 1:30 PM - 3:30 PM","endTime":"2026-12-22T15:30:00","type":"exam","courseCode":"CPCS-331","section":"ALL"},
-  {"id":"evt-327","title":"CPIS-250 Final Exam","description":"Final Exam | 1:30 PM - 3:30 PM","endTime":"2026-12-22T15:30:00","type":"exam","courseCode":"CPIS-250","section":"ALL"},
 
   {"id":"evt-328","title":"CPCS-433 Final Exam","description":"Final Exam | 8:30 AM - 10:30 AM","endTime":"2026-12-23T10:30:00","type":"exam","courseCode":"CPCS-433","section":"ALL"},
   {"id":"evt-329","title":"CPCS-204 Final Exam","description":"Final Exam | 8:30 AM - 10:30 AM","endTime":"2026-12-23T10:30:00","type":"exam","courseCode":"CPCS-204","section":"ALL"},
